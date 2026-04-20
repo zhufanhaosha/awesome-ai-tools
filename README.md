@@ -6,6 +6,7 @@
 
 ##  文本生成与办公
 - [ChatGPT](https://chat.openai.com/) - 全球领先的 AI 对话模型。
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
 - [Claude](https://claude.ai/) - 擅长长文本分析与逻辑推理。
 - [Kimi](https://kimi.moonshot.cn/) - 支持超长上下文的国产 AI。
 
