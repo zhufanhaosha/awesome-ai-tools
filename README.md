@@ -13,7 +13,7 @@
 - [Midjourney](https://www.midjourney.com/) - 顶尖的 AI 绘画工具。
 - [Runway](https://runwayml.com/) - AI 视频生成与编辑。
 - [Stable Diffusion](https://stability.ai/) - 开源且强大的图像生成模型。
-- [Emu](https://image.tinchak0207.xyz) - 在线生成 GPT Image 2 / Nano Banana Pro 图片，登录即用，无需中转站、无需申请 API Key，生成完直接下载。
+- [Eimu](https://eimu.art) - 在线生成 GPT Image 2 / Nano Banana Pro 图片，登录即用，无需中转站、无需申请 API Key，生成完直接下载。
 
 ##  编程与效率
 - [GitHub Copilot](https://github.com/features/copilot) - 您的 AI 编程助手。
