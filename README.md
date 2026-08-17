@@ -17,6 +17,7 @@
 ##  编程与效率
 - [GitHub Copilot](https://github.com/features/copilot) - 您的 AI 编程助手。
 - [Cursor](https://www.cursor.com/) - 下一代 AI 代码编辑器。
+- [Agent QA](https://github.com/vostride/agent-qa) - 源代码可查阅的应用质量测试工具，可通过 CLI、仪表盘和 MCP 服务器编写、运行和排查自然语言 Web 与移动端测试。
 
 ## 🛠️ 如何贡献？
 欢迎通过提交 Issue 或 Pull Request 来推荐更多好用的工具！
