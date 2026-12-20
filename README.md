@@ -17,6 +17,7 @@
 ##  编程与效率
 - [GitHub Copilot](https://github.com/features/copilot) - 您的 AI 编程助手。
 - [Cursor](https://www.cursor.com/) - 下一代 AI 代码编辑器。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 🛠️ 如何贡献？
 欢迎通过提交 Issue 或 Pull Request 来推荐更多好用的工具！
